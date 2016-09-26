@@ -1,4 +1,4 @@
-The following table shows the currently planned releases and features for CBGraph.
+The following table shows the currently planned releases and features for CBGraph:
 
 |Feature|Planned for|Release|Tickets|Comment|
 |:-:|---|---|---|---|
